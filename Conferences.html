@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 
 
-<html>
+<html lang="en">
 
 
 
@@ -9,12 +9,19 @@
 <meta charset="utf-8">
 	<link type="text/css" rel="stylesheet" href="style.css"/>
 	<style type="text/css">
-A:link {text-decoration: none}
-A:visited {text-decoration: color:violet}
-A:active {text-decoration: none}
-A:hover {text-decoration: none}
+a:link, a:visited {
+    color: #006092;
+    text-decoration: none;
+}
 
-a {color: #006092}
+a:hover, a:active {
+    color: maroon;
+}
+
+
+a {
+    transition: color 0.8s ease;
+}
 
 div.fixedleft {
   position: fixed;
@@ -32,7 +39,7 @@ div.fixedright {
 
 
 	
-<title>Julian Scheuer&acute;s Homepage</title>
+<title>Julian Scheuer&rsquo;s Homepage</title>
 </head>
 
 
@@ -50,7 +57,8 @@ Institut f&uuml;r Mathematik<br>
 Robert-Mayer-Str. 10, Raum 803<br>
 60325 Frankfurt<br>
 E-Mail: <a style="color:white" href="mailto:scheuer@math.uni-frankfurt.de">scheuer@math.uni-frankfurt.de</a><br>
-Phone: +49-69-798-22568
+Phone: <a href="tel:+496979822568" style="color:white">+49-69-798-22568</a>
+</td>
 
 <td> 
 <strong style="font-size: 2em">Geometric Analysis and <br>Partial Differential Equations</strong></td>
@@ -68,7 +76,7 @@ Phone: +49-69-798-22568
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;	<a href="Funding.html">Funding</a>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 	<a href="Conferences.html">Conferences</a>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 	<a href="SDKDG.html">Sddt. Kolloquium</a>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 	<a href="Peer Review.html">Peer Review</a>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 	<a href="Peer%20Review.html">Peer Review</a>
 
 <!-- &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 	<a href="https://jsscheuer.github.io/PDE-Flows-School-2024/">LMS PDE-Flows Summer School</a>-->
 </b></p>
